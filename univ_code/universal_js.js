@@ -1,4 +1,11 @@
-// Navbar scripts
+// ============================================================
+// BUISA — Universal scripts
+// Contents:
+//   1. Navbar toggle
+//   2. Language selector
+// ============================================================
+
+// ------------------------- 1. Navbar toggle --------------------------
 const toggleNavBtn = document.getElementById('toggleBtn');
 const navbar = document.getElementById('navbar');
 const mainContent = document.querySelector('.univ_page-main-content');
@@ -11,14 +18,14 @@ mainContent.style.width = 'calc(100% - 60px)';
 // Navbar click toggle
 toggleNavBtn.addEventListener('click', () => {
     navbar.classList.toggle('tucked');
-    
+
     // Check if mobile
     if (window.innerWidth <= 900) {
         // Toggle mobile menu visibility without shifting layout
         navbar.classList.toggle('active');
         return;
     }
-    
+
     if (navbar.classList.contains('tucked')) {
         mainContent.style.marginLeft = '60px';
         mainContent.style.width = 'calc(100% - 60px)';
@@ -65,3 +72,11 @@ navbar.addEventListener('transitionend', (e) => {
         }
     }
 });
+
+// ------------------------ 2. Language selector -----------------------
+const univSelector = document.getElementById('univ_selector');
+if (univSelector) {
+    univSelector.addEventListener('change', () => {
+        window.location.href = univSelector.value;
+    });
+}

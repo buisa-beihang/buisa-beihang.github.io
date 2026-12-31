@@ -1,18 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
     <title>404 | BUISA (Beihang University Indonesian Students' Association)</title>
+
+    <!-- Shared styles -->
     <link rel="stylesheet" href="univ_code/universal_css.css">
-  </head>
-  <body>
-      <div class="univ_page-main-content-30px-margin" style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 60px 0;">
-          <h1 style="font-size: 96px; color: #680000; margin-bottom: 20px;">404</h1>
-          <h2 style="font-size: 28px; margin-bottom: 15px;">Page not found</h2>
-          <p style="margin-bottom: 8px;">找不到本页面</p>
-          <p style="margin-bottom: 30px;">Laman web tak ditemukan</p>
-          <a href="/" class="univ_button univ_button-text" style="display: inline-block; text-decoration: none;">Go to Homepage</a>
-      </div>
-  </body>
+
+    <!-- Page-specific styles -->
+    <style>
+        /* 1. 404 layout - centred stack */
+        .p404 {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        /* 2. 404 typography */
+        .p404_code {
+            font-size: 96px;
+            color: #680000;
+            margin-bottom: 20px;
+        }
+
+        .p404_heading {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .p404_translation {
+            margin-bottom: 8px;
+        }
+
+        .p404_translation:last-of-type {
+            margin-bottom: 30px;
+        }
+
+        /* 3. 404 button */
+        .p404_button {
+            display: inline-block;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="univ_page-main-content-30px-margin p404">
+        <h1 class="p404_code">404</h1>
+        <h2 class="p404_heading">Page not found</h2>
+
+        <!-- Translations -->
+        <p class="p404_translation">找不到本页面</p>
+        <p class="p404_translation">Laman web tak ditemukan</p>
+
+        <a href="/" class="univ_button univ_button-text p404_button">Go to Homepage</a>
+    </div>
+</body>
 </html>

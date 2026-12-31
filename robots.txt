@@ -1,11 +1,16 @@
 User-agent: *
 Allow: /
 
-# Prevent media assets from showing up as search results
-Disallow: /media_assets/
+# Internal development template - not for indexing
+Disallow: /assets/dev_template/
 
-# Keep univ_code and fonts allowed so the site looks good to the bot
+# Error page - not for indexing
+Disallow: /404.html
+
+# Keep code, fonts, page media and org logos allowed so the site renders fully for the bot
 Allow: /univ_code/
-Allow: /fonts/
+Allow: /assets/fonts/
+Allow: /assets/media_pages/
+Allow: /assets/media_org/
 
 Sitemap: https://buisa.offic.web.id/sitemap.xml
